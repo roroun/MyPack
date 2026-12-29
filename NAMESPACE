@@ -10,6 +10,7 @@ export(rw.freq1.max)
 export(rw.merge.sdtm)
 export(rw.paste)
 export(rw.smd)
+export(rw.t.surv)
 export(rw.tlf.compare)
 export(rw.tlf.diff)
 importFrom(DescTools,
@@ -33,12 +34,20 @@ importFrom(data.table,
   fcase,
   nafill,
   rbindlist,
+  setorder,
   tstrsplit
 )
 importFrom(doconv,docx2pdf)
 importFrom(dplyr,
   recode,
   select
+)
+importFrom(ggplot2,
+  element_blank,
+  element_line,
+  element_text,
+  margin,
+  theme
 )
 importFrom(grid,
   grid.newpage,
@@ -63,8 +72,10 @@ importFrom(stringr,
   str_detect,
   str_ends,
   str_extract,
+  str_rank,
   str_replace,
   str_replace_all,
   str_subset,
   str_trim
 )
+importFrom(survminer,surv_pvalue)

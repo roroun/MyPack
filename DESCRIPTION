@@ -17,9 +17,11 @@ Imports:
     DescTools,
     lubridate,
     Hmisc,
+    survminer,
+    ggplot2,
     pdftools,
     grid,
     gridExtra,
     doconv,
     htmlwidgets
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
